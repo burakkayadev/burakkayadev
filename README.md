@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <img src="banner-light.png" alt="Burak Kaya, yazılım geliştirici. Fikirleri sade ve hızlı ürünlere dönüştürüyorum. Projeler: TOUCHLINE 27, TekTıkla, KolayKur." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="tv-dark.gif">
+  <img src="tv-light.gif" alt="Burak Kaya, yazılım geliştirici. Bir televizyonda projelerinden gerçek ekran kayıtları sırayla oynuyor: TOUCHLINE 27 maç motoru, TekTıkla ile video indirme ve KolayKur ile uygulama arama." width="100%">
 </picture>
 
 <p><a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--posta%20g%C3%B6nder-0e1a2b?style=flat-square&logo=gmail&logoColor=white" height="28" alt="E-posta gönder" /></a>&nbsp;<a href="https://burakkayadev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B6y%20sitesi-0e1a2b?style=flat-square&logo=googlechrome&logoColor=white" height="28" alt="Portföy sitesi" /></a>&nbsp;<a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffc42e?style=flat-square&logo=buymeacoffee&logoColor=0e1a2b" height="28" alt="Buy Me a Coffee" /></a></p>
