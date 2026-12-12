@@ -5,7 +5,7 @@
   <img src="tv-light.gif" alt="Burak Kaya, yazılım geliştirici. Windows araçları ve bir futbol menajerlik oyunu yapıyorum. Televizyonda projelerin gerçek ekran kayıtları sırayla oynuyor: TOUCHLINE 27 maç motoru, TekTıkla ile video indirme ve KolayKur ile uygulama arama." width="100%">
 </picture>
 
-<p><a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--posta%20g%C3%B6nder-0e1a2b?style=flat-square&logo=gmail&logoColor=white" height="28" alt="E-posta gönder" /></a>&nbsp;<a href="https://burakkayadev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B6y%20sitesi-0e1a2b?style=flat-square&logo=googlechrome&logoColor=white" height="28" alt="Portföy sitesi" /></a>&nbsp;<a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffc42e?style=flat-square&logo=buymeacoffee&logoColor=0e1a2b" height="28" alt="Buy Me a Coffee" /></a></p>
+<p><a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--posta%20g%C3%B6nder-0e1a2b?style=flat-square&logo=gmail&logoColor=white" height="28" alt="E-posta gönder" /></a>&nbsp;<a href="https://burakkayadev.com"><img src="https://img.shields.io/badge/Portf%C3%B6y%20sitesi-0e1a2b?style=flat-square&logo=googlechrome&logoColor=white" height="28" alt="Portföy sitesi" /></a>&nbsp;<a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffc42e?style=flat-square&logo=buymeacoffee&logoColor=0e1a2b" height="28" alt="Buy Me a Coffee" /></a></p>
 
 <sub>Sosyal medya hesaplarım yakında burada olacak. <a href="#english">English version</a></sub>
 
@@ -53,7 +53,7 @@ Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winge
 </tr>
 </table>
 
-<sub>Görseller uygulamaların kendisinden alındı. Üçünü de [burakkayadev.github.io](https://burakkayadev.github.io) adresinde deneyebilirsin.</sub>
+<sub>Görseller uygulamaların kendisinden alındı. Üçünü de [burakkayadev.com](https://burakkayadev.com) adresinde deneyebilirsin.</sub>
 
 <sub>TOUCHLINE 27 ticari olmayan bir hobi projesidir; herhangi bir kulüp, lig veya yayıncı ile resmî bağlantısı yoktur. Adlar ve logolar ilgili sahiplerine aittir.</sub>
 
@@ -76,7 +76,7 @@ TOUCHLINE 27 ise ihtiyaçtan değil, hevesten doğdu. Futbolu ve menajerlik oyun
 - **Windows uygulamaları.** KolayKur: winget ve Microsoft Store'u tek pencerede toplayan, kurulum istemeyen tek bir exe. WPF ve .NET ile yazıldı.
 - **Yapay zekâlı medya araçları.** TekTıkla: indirme, özet, Reels kesitleri ve dublaj tek uygulamada. Arayüzü 13 dilde; aynı Wi-Fi'daki telefondan da kullanılıyor.
 - **Tarayıcıda 3D oyun.** TOUCHLINE 27: maçlar tarayıcıda, 3D bir maç motorunda oynanıyor. Aynı oyun Windows, Linux ve Android için de indirilebiliyor.
-- **Web siteleri.** Portföy sitem: çerçeve (framework) kullanmadan yazılmış tek bir HTML dosyası; iki dilli, açık ve koyu temalı.
+- **Web siteleri.** Portföy sitem: çerçeve ve hazır kütüphane kullanmadan elle yazıldı. Tam ekran slaytlardan oluşuyor, geçişi ekranı süpüren bir cam levha yapıyor; iki dilli, açık ve koyu temalı.
 
 </td>
 <td width="50%" valign="top">
@@ -139,7 +139,7 @@ I like things simple, fast and tidy. I use Windows the same way: I customize it 
 3. **I grow it by using it.** TekTıkla was only a downloader. Using it led to summaries, Reels, dubbing and a converter, and to an interface in 13 languages.
 4. **I say so plainly when it's done.** When I stop working on a project, I write down what will keep working and what will age. The source code stays open.
 
-The portfolio site is also available in English: [burakkayadev.github.io](https://burakkayadev.github.io/?lang=en)
+The portfolio site is also available in English: [burakkayadev.com](https://burakkayadev.com/?lang=en)
 
 TOUCHLINE 27 is a non-commercial hobby project with no official affiliation to any club, league or broadcaster. Names and logos belong to their respective owners.
 
@@ -152,4 +152,4 @@ TOUCHLINE 27 is a non-commercial hobby project with no official affiliation to a
   <img src="https://raw.githubusercontent.com/burakkayadev/burakkayadev/output/snake-light.svg" alt="Son bir yılın katkı grafiğini dolaşıp kareleri yiyen yılan animasyonu" width="100%">
 </picture>
 
-<p align="center"><a href="https://burakkayadev.github.io"><img src="media/logo.svg" alt="bk logosu: ekranında bk yazan küçük bir televizyon" width="64" height="64"></a></p>
+<p align="center"><a href="https://burakkayadev.com"><img src="media/logo.svg" alt="bk logosu: ekranında bk yazan küçük bir televizyon" width="64" height="64"></a></p>
