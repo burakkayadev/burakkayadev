@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="banner.png" alt="Burak Kaya: fikirleri yapay zekayla ürüne çeviriyorum" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner-light.png" alt="Burak Kaya, yazılım geliştirici, İstanbul. Fikirleri sade ve hızlı ürünlere dönüştürüyorum." width="100%">
+</picture>
 
-<br/>
-
-<a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--POSTA-G%C3%96NDER-ff9a00?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0e0f14" alt="E-posta gönder" /></a>
-<a href="https://burakkayadev.github.io"><img src="https://img.shields.io/badge/PORTF%C3%96Y-S%C4%B0TEY%C4%B0%20A%C3%87-ff9a00?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0e0f14" alt="Portföy sitesi" /></a>
-<a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-DESTEK%20OL-ff9a00?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=0e0f14" alt="Buy Me a Coffee" /></a>
+<p><a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--posta%20g%C3%B6nder-0e1a2b?style=flat-square&logo=gmail&logoColor=white" height="28" alt="E-posta gönder" /></a>&nbsp;<a href="https://burakkayadev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B6y%20sitesi-0e1a2b?style=flat-square&logo=googlechrome&logoColor=white" height="28" alt="Portföy sitesi" /></a>&nbsp;<a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffc42e?style=flat-square&logo=buymeacoffee&logoColor=0e1a2b" height="28" alt="Buy Me a Coffee" /></a></p>
 
 <sub>Sosyal medya hesaplarım yakında burada olacak.</sub>
 
@@ -16,9 +15,9 @@
 
 ## Hakkımda
 
-Merhaba, ben Burak. İstanbul'da yaşıyorum ve fikirleri yapay zekayla çalışan ürünlere çeviriyorum: günlük işleri kolaylaştıran araçlar, sade arayüzlü uygulamalar ve hayalini kurduğum bir futbol menajerlik oyunu.
+Merhaba, ben Burak. İstanbul'da yazılım geliştiriyorum. Bir fikri alıp yapay zekâyla kısa sürede çalışan, sade ve hızlı bir ürüne çeviriyorum.
 
-Her şeyin sade, hızlı ve güzel olmasını seviyorum. Yarım kalmış bir proje ya da aklında bir fikir varsa yukarıdaki düğmeden bana yaz; birlikte netleştirelim.
+Bilgisayarımı da aynı zevkle kullanıyorum; yaptığım uygulamalar bu alışkanlıktan doğuyor. Önce kendi işimi kolaylaştırıyorum, sonra herkesle paylaşıyorum. Aklında bir fikir ya da yarım kalmış bir proje varsa yukarıdaki düğmeden bana yaz, birlikte netleştirelim.
 
 <br/>
 
@@ -26,8 +25,8 @@ Her şeyin sade, hızlı ve güzel olmasını seviyorum. Yarım kalmış bir pro
 
 | [TOUCHLINE 27](https://touchline27.com) | [TekTıkla](https://github.com/burakkayadev/TekTikla) | [KolayKur](https://github.com/burakkayadev/KolayKur) |
 | :--- | :--- | :--- |
-| Hep yapmak istediğim 3D futbol menajerlik oyunu. Tarayıcıda oynanıyor; Windows, Linux ve Android için de indirilebiliyor. Ticari değil, isteyen oynayabilir. | Linki yapıştır, kaliteyi seç, indir. Tüm kaliteler, MP3, altyazı ve yapay zekayla video özeti. Windows için. | Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store uygulamalarıyla çalışır. |
-| 🟢 Gelişiyor | ⚪ Geliştirme durdu, kullanılabilir | ⚪ Geliştirme durdu, kullanılabilir |
+| Hep yapmak istediğim 3D futbol menajerlik oyunu. Tarayıcıda oynanıyor; Windows, Linux ve Android için indirilebiliyor. Ticari bir amacı yok; isteyen oynayabilir. | Linki yapıştır, kaliteyi seç, indir. Yapay zekâyla video özeti, Reels klipleri, dublaj ve dosya dönüştürme de içinde. Windows 10 ve 11 için; telefondan da kullanılabiliyor, arayüzü 13 dilde. | Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store uygulamalarıyla çalışır. |
+| 🟢 Gelişiyor | ⚪ Kullanılabilir, geliştirme durdu | ⚪ Kullanılabilir, geliştirme durdu |
 
 <sub>TOUCHLINE 27 ticari olmayan bir hobi projesidir; herhangi bir kulüp, lig veya yayıncı ile resmî bağlantısı yoktur. Adlar ve logolar ilgili sahiplerine aittir.</sub>
 
@@ -35,8 +34,8 @@ Her şeyin sade, hızlı ve güzel olmasını seviyorum. Yarım kalmış bir pro
 
 ## Şu sıralar
 
-- Yapay zekayla yeni ürünler geliştiriyorum
-- 3D oyun geliştirmeyi öğreniyorum
 - TOUCHLINE 27'yi büyütüyorum
+- 3D oyun geliştirmeyi öğreniyorum
+- Yapay zekâyla yeni ürünler deniyorum
 
-<sub>Projelerin etkileşimli tanıtımı ve İngilizce sürüm için: [burakkayadev.github.io](https://burakkayadev.github.io)</sub>
+<sub>Projeleri sitede deneyebilir, İngilizce sürümünü okuyabilirsin: [burakkayadev.github.io](https://burakkayadev.github.io)</sub>
