@@ -15,10 +15,43 @@
 
 ## Projelerim
 
-| <a href="https://touchline27.com"><img src="media/touchline27.jpg" alt="TOUCHLINE 27 maç motorundan bir kare: ceza sahası önünde gelişen bir atak" width="100%"></a> | <a href="https://github.com/burakkayadev/TekTikla"><img src="media/tektikla.jpg" alt="TekTıkla ekranı: bir video linki analiz edilmiş, kalite seçenekleri listeleniyor" width="100%"></a> | <a href="https://github.com/burakkayadev/KolayKur"><img src="media/kolaykur.jpg" alt="KolayKur ekranı: bir arama için winget ve Microsoft Store sonuçları" width="100%"></a> |
-| :--- | :--- | :--- |
-| **[TOUCHLINE 27](https://touchline27.com)**<br>Hep yapmak istediğim 3D futbol menajerlik oyunu. Tarayıcıda oynanıyor; Windows, Linux ve Android için indirilebiliyor. Ticari bir amacı yok; isteyen oynayabilir. | **[TekTıkla](https://github.com/burakkayadev/TekTikla)**<br>Linki yapıştır, kaliteyi seç, indir. Yapay zekâyla video özeti, Reels klipleri, dublaj ve dosya dönüştürme de içinde. Windows 10 ve 11 için; telefondan da kullanılabiliyor, arayüzü 13 dilde. | **[KolayKur](https://github.com/burakkayadev/KolayKur)**<br>Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store uygulamalarıyla çalışır. |
-| 🟢 Gelişiyor | ⚪ Kullanılabilir, geliştirme durdu | ⚪ Kullanılabilir, geliştirme durdu |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://touchline27.com"><img src="media/touchline27.jpg" alt="TOUCHLINE 27 maç motorundan bir kare: ceza sahası önünde gelişen bir atak" width="100%"></a>
+
+**[TOUCHLINE 27](https://touchline27.com)**
+
+Hep yapmak istediğim 3D futbol menajerlik oyunu. Tarayıcıda oynanıyor; Windows, Linux ve Android için indirilebiliyor. Ticari bir amacı yok; isteyen oynayabilir.
+
+🟢 Gelişiyor
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/burakkayadev/TekTikla"><img src="media/tektikla.jpg" alt="TekTıkla ekranı: bir video linki analiz edilmiş, kalite seçenekleri listeleniyor" width="100%"></a>
+
+**[TekTıkla](https://github.com/burakkayadev/TekTikla)**
+
+Linki yapıştır, kaliteyi seç, indir. Yapay zekâyla video özeti, Reels klipleri, dublaj ve dosya dönüştürme de içinde. Windows 10 ve 11 için; telefondan da kullanılabiliyor, arayüzü 13 dilde.
+
+⚪ Kullanılabilir, geliştirme durdu
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/burakkayadev/KolayKur"><img src="media/kolaykur.jpg" alt="KolayKur ekranı: bir arama için winget ve Microsoft Store sonuçları" width="100%"></a>
+
+**[KolayKur](https://github.com/burakkayadev/KolayKur)**
+
+Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store uygulamalarıyla çalışır.
+
+⚪ Kullanılabilir, geliştirme durdu
+
+</td>
+</tr>
+</table>
 
 <sub>Görseller uygulamaların kendisinden alındı. Üçünü de [burakkayadev.github.io](https://burakkayadev.github.io) adresinde deneyebilirsin.</sub>
 
