@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.gif">
-  <img src="banner-light.gif" alt="Burak Kaya, yazılım geliştirici. Windows araçları ve bir futbol menajerlik oyunu yapıyorum. Üç cam şeritte projelerin gerçek ekran kayıtları oynuyor: TOUCHLINE 27 maç motoru, TekTıkla ile video indirme ve KolayKur ile uygulama arama." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.gif?v=2">
+  <img src="banner-light.gif?v=2" alt="Burak Kaya, yazılım geliştirici. Windows araçları ve bir futbol menajerlik oyunu yapıyorum. Üç cam şeritte projelerin gerçek ekran kayıtları oynuyor: TOUCHLINE 27 maç motoru, TekTıkla ile video indirme ve KolayKur ile uygulama arama." width="100%">
 </picture>
 
 <p><a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--posta%20g%C3%B6nder-0e1a2b?style=flat-square&logo=gmail&logoColor=white" height="28" alt="E-posta gönder" /></a>&nbsp;<a href="https://burakkayadev.com"><img src="https://img.shields.io/badge/Portf%C3%B6y%20sitesi-0e1a2b?style=flat-square&logo=googlechrome&logoColor=white" height="28" alt="Portföy sitesi" /></a>&nbsp;<a href="https://x.com/burakkayadev"><img src="https://img.shields.io/badge/X-0e1a2b?style=flat-square&logo=x&logoColor=white" height="28" alt="X" /></a>&nbsp;<a href="https://www.instagram.com/burakkayadev/"><img src="https://img.shields.io/badge/Instagram-0e1a2b?style=flat-square&logo=instagram&logoColor=white" height="28" alt="Instagram" /></a>&nbsp;<a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffc42e?style=flat-square&logo=buymeacoffee&logoColor=0e1a2b" height="28" alt="Buy Me a Coffee" /></a></p>
@@ -152,4 +152,4 @@ TOUCHLINE 27 is a non-commercial hobby project with no official affiliation to a
   <img src="https://raw.githubusercontent.com/burakkayadev/burakkayadev/output/snake-light.svg" alt="Son bir yılın katkı grafiğini dolaşıp kareleri yiyen yılan animasyonu" width="100%">
 </picture>
 
-<p align="center"><a href="https://burakkayadev.com"><img src="media/logo.svg" alt="bk logosu: bk harfleri ve üstünden geçen eğik sarı cam levha" width="64" height="64"></a></p>
+<p align="center"><a href="https://burakkayadev.com"><img src="media/logo.svg?v=2" alt="bk logosu: bk harfleri ve üstünden geçen eğik sarı cam levha" width="64" height="64"></a></p>
