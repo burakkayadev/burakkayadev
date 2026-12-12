@@ -79,3 +79,10 @@ Futbolu ve menajerlik oyunlarını çok seviyorum. TOUCHLINE 27 bu sevgiden doğ
 - Yapay zekâyla yeni ürünler deniyorum
 
 <sub>Projeleri sitede deneyebilir, İngilizce sürümünü okuyabilirsin: [burakkayadev.github.io](https://burakkayadev.github.io)</sub>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/burakkayadev/burakkayadev/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/burakkayadev/burakkayadev/output/snake-light.svg" alt="Son bir yılın katkı grafiğini dolaşıp kareleri yiyen yılan animasyonu" width="100%">
+</picture>
