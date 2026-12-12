@@ -5,6 +5,7 @@
 <br/>
 
 <a href="mailto:burakcnkkaya@gmail.com"><img src="https://img.shields.io/badge/E--POSTA-G%C3%96NDER-ff9a00?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0e0f14" alt="E-posta gönder" /></a>
+<a href="https://burakkayadev.github.io"><img src="https://img.shields.io/badge/PORTF%C3%96Y-S%C4%B0TEY%C4%B0%20A%C3%87-ff9a00?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0e0f14" alt="Portföy sitesi" /></a>
 <a href="https://buymeacoffee.com/burakkayadev"><img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-DESTEK%20OL-ff9a00?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=0e0f14" alt="Buy Me a Coffee" /></a>
 
 <sub>Sosyal medya hesapları: yakında</sub>
