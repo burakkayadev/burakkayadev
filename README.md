@@ -9,14 +9,9 @@
 
 <table>
 <tr>
-<td width="40%" valign="top">
+<td>
 
-<a href="https://touchline27.com"><img src="media/card-touchline27.jpg" width="100%" alt="TOUCHLINE 27 maç motorundan bir kare: yayın kamerasından orta saha, iki takım oyun kuruyor"></a>
-
-</td>
-<td width="60%" valign="top">
-
-**[TOUCHLINE 27](https://touchline27.com)**
+<a href="https://touchline27.com"><img align="left" width="40%" src="media/card-touchline27.jpg" alt="TOUCHLINE 27 maç motorundan bir kare: yayın kamerasından orta saha, iki takım oyun kuruyor"></a> **[TOUCHLINE 27](https://touchline27.com)**
 
 Hep yapmak istediğim 3D futbol menajerlik oyunu: 41 lig, 736 kulüp. Tarayıcıda oynanıyor; Windows ve Linux için indirilebiliyor. Android için yalnızca 3D maç demosu var. Ticari bir amacı yok, isteyen oynayabilir.
 
@@ -28,14 +23,9 @@ Durum: geliştiriliyor
 
 <table>
 <tr>
-<td width="40%" valign="top">
+<td>
 
-<a href="https://github.com/burakkayadev/TekTikla"><img src="media/card-tektikla.jpg" width="100%" alt="TekTıkla ana ekranı: link kutusu; Analiz Et, Hızlı İndir, Hızlı MP3 ve AI ile Özetle düğmeleri; solda özellik menüsü"></a>
-
-</td>
-<td width="60%" valign="top">
-
-**[TekTıkla](https://github.com/burakkayadev/TekTikla)**
+<a href="https://github.com/burakkayadev/TekTikla"><img align="left" width="40%" src="media/card-tektikla.jpg" alt="TekTıkla ana ekranı: link kutusu; Analiz Et, Hızlı İndir, Hızlı MP3 ve AI ile Özetle düğmeleri; solda özellik menüsü"></a> **[TekTıkla](https://github.com/burakkayadev/TekTikla)**
 
 Linki yapıştır, kaliteyi seç, indir. Yapay zekâyla video özeti, Reels klipleri, dublaj ve dosya dönüştürme de içinde. Windows 10 ve 11 için; aynı Wi-Fi'daki telefondan da kullanılabiliyor, arayüzü 13 dilde.
 
@@ -47,14 +37,9 @@ Durum: kullanılabilir, güncelleme almıyor (son sürüm v3.0.0)
 
 <table>
 <tr>
-<td width="40%" valign="top">
+<td>
 
-<a href="https://github.com/burakkayadev/KolayKur"><img src="media/card-kolaykur.jpg" width="100%" alt="KolayKur ayarlar ekranı: tema, dil, winget durumu ve günlük dosyası"></a>
-
-</td>
-<td width="60%" valign="top">
-
-**[KolayKur](https://github.com/burakkayadev/KolayKur)**
+<a href="https://github.com/burakkayadev/KolayKur"><img align="left" width="40%" src="media/card-kolaykur.jpg" alt="KolayKur ayarlar ekranı: tema, dil, winget durumu ve günlük dosyası"></a> **[KolayKur](https://github.com/burakkayadev/KolayKur)**
 
 Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store ile çalışır; kurulum istemeyen tek bir exe dosyası.
 
