@@ -1,53 +1,37 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/banner-dark.png">
-  <img src="media/banner-light.png" width="100%" alt="Burak Kaya, yazılım geliştirici. Windows araçları ve bir futbol menajerlik oyunu yapıyorum. Yanında üç cam şeritte TOUCHLINE 27, TekTıkla ve KolayKur'un gerçek ekranlarından kesitler.">
+  <source media="(prefers-color-scheme: dark)" srcset="media/baslik-koyu.png">
+  <img src="media/baslik-acik.png" width="361" alt="Burak Kaya">
 </picture>
 
-[burakkayadev.com](https://burakkayadev.com)&emsp;[İletişim](https://burakkayadev.com/#contact)&emsp;[X](https://x.com/burakkayadev)&emsp;[Instagram](https://www.instagram.com/burakkayadev/)&emsp;[Buy Me a Coffee](https://buymeacoffee.com/burakkayadev)&emsp;[English](#english)
+Yazılım geliştiriciyim; Windows araçları ve bir futbol menajerlik oyunu yapıyorum.
+
+[burakkayadev.com](https://burakkayadev.com)&emsp;[İletişim](https://burakkayadev.com/#contact)&emsp;[X](https://x.com/burakkayadev)&emsp;[Instagram](https://www.instagram.com/burakkayadev/)&emsp;[Buy&nbsp;Me&nbsp;a&nbsp;Coffee](https://buymeacoffee.com/burakkayadev)&emsp;[English](#english)
 
 ## Projelerim
 
-<table>
-<tr>
-<td>
+### [TOUCHLINE 27](https://touchline27.com)
 
-<a href="https://touchline27.com"><img align="left" width="40%" src="media/card-touchline27.jpg" alt="TOUCHLINE 27 maç motorundan bir kare: yayın kamerasından orta saha, iki takım oyun kuruyor"></a> **[TOUCHLINE 27](https://touchline27.com)**
+<a href="https://touchline27.com"><img src="media/proje-touchline27.jpg" width="100%" alt="TOUCHLINE 27'de gece maçı: ışıklar altında dolu tribünler, sahada kırmızı ve beyaz formalı iki takım / A night match in TOUCHLINE 27: packed stands under the floodlights, two teams in red and white on the pitch"></a>
 
 Hep yapmak istediğim 3D futbol menajerlik oyunu: 41 lig, 736 kulüp. Tarayıcıda oynanıyor; Windows ve Linux için indirilebiliyor. Android için yalnızca 3D maç demosu var. Ticari bir amacı yok, isteyen oynayabilir.
 
 Durum: geliştiriliyor
 
-</td>
-</tr>
-</table>
+### [TekTıkla](https://github.com/burakkayadev/TekTikla)
 
-<table>
-<tr>
-<td>
-
-<a href="https://github.com/burakkayadev/TekTikla"><img align="left" width="40%" src="media/card-tektikla.jpg" alt="TekTıkla ana ekranı: link kutusu; Analiz Et, Hızlı İndir, Hızlı MP3 ve AI ile Özetle düğmeleri; solda özellik menüsü"></a> **[TekTıkla](https://github.com/burakkayadev/TekTikla)**
+<a href="https://github.com/burakkayadev/TekTikla"><img src="media/proje-tektikla.jpg" width="100%" alt="TekTıkla ana ekranı: link kutusu; Analiz Et, Hızlı İndir, Hızlı MP3 ve AI ile Özetle düğmeleri; solda özellik menüsü / TekTıkla home screen: the link box; buttons to analyse, quick download, quick MP3 and summarise with AI; the feature menu on the left"></a>
 
 Linki yapıştır, kaliteyi seç, indir. Yapay zekâyla video özeti, Reels klipleri, dublaj ve dosya dönüştürme de içinde. Windows 10 ve 11 için; aynı Wi-Fi'daki telefondan da kullanılabiliyor, arayüzü 13 dilde.
 
 Durum: kullanılabilir, güncelleme almıyor (son sürüm v3.0.0)
 
-</td>
-</tr>
-</table>
+### [KolayKur](https://github.com/burakkayadev/KolayKur)
 
-<table>
-<tr>
-<td>
-
-<a href="https://github.com/burakkayadev/KolayKur"><img align="left" width="40%" src="media/card-kolaykur.jpg" alt="KolayKur ayarlar ekranı: tema, dil, winget durumu ve günlük dosyası"></a> **[KolayKur](https://github.com/burakkayadev/KolayKur)**
+<a href="https://github.com/burakkayadev/KolayKur"><img src="media/proje-kolaykur.jpg" width="100%" alt="KolayKur'un koyu temadaki Ayarlar ekranı: tema, dil, winget durumu ve günlük dosyası / KolayKur settings screen in the dark theme: theme, language, winget status and log file"></a>
 
 Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store ile çalışır; kurulum istemeyen tek bir exe dosyası.
 
 Durum: kullanılabilir, arşivlendi (son sürüm v1.0.0)
-
-</td>
-</tr>
-</table>
 
 <sub>Görseller uygulamaların kendi ekranlarından alındı. Üçünü de [burakkayadev.com](https://burakkayadev.com) adresindeki tıklanabilir örneklerle deneyebilirsin.</sub>
 
@@ -104,4 +88,4 @@ TOUCHLINE 27 is a non-commercial hobby project with no official affiliation to a
 
 <br>
 
-<p align="center"><a href="https://burakkayadev.com"><img src="media/logo.svg?v=2" alt="bk logosu: bk harfleri ve üstünden geçen eğik sarı cam levha" width="64" height="64"></a></p>
+<p align="center"><a href="https://burakkayadev.com"><img src="media/logo.svg?v=2" alt="bk logosu: bk harfleri ve üstünden geçen eğik sarı cam levha / bk logo: the letters bk crossed by a slanted yellow glass panel" width="64" height="64"></a></p>
