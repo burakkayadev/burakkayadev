@@ -1,33 +1,35 @@
+<h1>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/baslik-koyu.png">
   <img src="media/baslik-acik.png" width="361" alt="Burak Kaya">
 </picture>
+</h1>
 
 Yazılım geliştiriciyim; Windows araçları ve bir futbol menajerlik oyunu yapıyorum.
 
-[burakkayadev.com](https://burakkayadev.com)&emsp;[İletişim](https://burakkayadev.com/#contact)&emsp;[X](https://x.com/burakkayadev)&emsp;[Instagram](https://www.instagram.com/burakkayadev/)&emsp;[Buy&nbsp;Me&nbsp;a&nbsp;Coffee](https://buymeacoffee.com/burakkayadev)&emsp;[English](#english)
+[burakkayadev.com](https://burakkayadev.com)&emsp;[İletişim](https://burakkayadev.com/#contact)&emsp;[X&nbsp;@burakkayadev](https://x.com/burakkayadev)&emsp;[Instagram](https://www.instagram.com/burakkayadev/)&emsp;[Buy&nbsp;Me&nbsp;a&nbsp;Coffee](https://buymeacoffee.com/burakkayadev)&emsp;[English](#english)
 
 ## Projelerim
 
-### [TOUCHLINE 27](https://touchline27.com)
+### TOUCHLINE 27
 
-<a href="https://touchline27.com"><img src="media/proje-touchline27.jpg" width="100%" alt="TOUCHLINE 27'de gece maçı: ışıklar altında dolu tribünler, sahada kırmızı ve beyaz formalı iki takım / A night match in TOUCHLINE 27: packed stands under the floodlights, two teams in red and white on the pitch"></a>
+<a href="https://touchline27.com"><img src="media/proje-touchline27.jpg" width="100%" alt="touchline27.com: TOUCHLINE 27'de ışıklar altında bir gece maçı, tribünler dolu / touchline27.com: a night match under the floodlights in TOUCHLINE 27, with packed stands"></a>
 
 Hep yapmak istediğim 3D futbol menajerlik oyunu: 41 lig, 736 kulüp. Tarayıcıda oynanıyor; Windows ve Linux için indirilebiliyor. Android için yalnızca 3D maç demosu var. Ticari bir amacı yok, isteyen oynayabilir.
 
 Durum: geliştiriliyor
 
-### [TekTıkla](https://github.com/burakkayadev/TekTikla)
+### TekTıkla
 
-<a href="https://github.com/burakkayadev/TekTikla"><img src="media/proje-tektikla.jpg" width="100%" alt="TekTıkla ana ekranı: link kutusu; Analiz Et, Hızlı İndir, Hızlı MP3 ve AI ile Özetle düğmeleri; solda özellik menüsü / TekTıkla home screen: the link box; buttons to analyse, quick download, quick MP3 and summarise with AI; the feature menu on the left"></a>
+<a href="https://github.com/burakkayadev/TekTikla"><img src="media/proje-tektikla.jpg" width="100%" alt="TekTıkla GitHub deposu: ana ekranda link kutusu; Analiz Et, Hızlı İndir, Hızlı MP3 ve AI ile Özetle düğmeleri; solda özellik menüsü / TekTıkla GitHub repository: the home screen with the link box, buttons to analyse, quick download, quick MP3 and summarise with AI, and the feature menu on the left"></a>
 
 Linki yapıştır, kaliteyi seç, indir. Yapay zekâyla video özeti, Reels klipleri, dublaj ve dosya dönüştürme de içinde. Windows 10 ve 11 için; aynı Wi-Fi'daki telefondan da kullanılabiliyor, arayüzü 13 dilde.
 
 Durum: kullanılabilir, güncelleme almıyor (son sürüm v3.0.0)
 
-### [KolayKur](https://github.com/burakkayadev/KolayKur)
+### KolayKur
 
-<a href="https://github.com/burakkayadev/KolayKur"><img src="media/proje-kolaykur.jpg" width="100%" alt="KolayKur'un koyu temadaki Ayarlar ekranı: tema, dil, winget durumu ve günlük dosyası / KolayKur settings screen in the dark theme: theme, language, winget status and log file"></a>
+<a href="https://github.com/burakkayadev/KolayKur"><img src="media/proje-kolaykur.jpg" width="100%" alt="KolayKur GitHub deposu: koyu temada Ayarlar ekranı; tema, dil, winget durumu ve günlük dosyası / KolayKur GitHub repository: the settings screen in the dark theme with theme, language, winget status and log file"></a>
 
 Windows uygulamalarını terminal açmadan ara, kur, güncelle ve kaldır. winget ve Microsoft Store ile çalışır; kurulum istemeyen tek bir exe dosyası.
 
