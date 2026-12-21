@@ -5,7 +5,7 @@
 </picture>
 </h1>
 
-Yazılım geliştiriciyim; Windows araçları ve bir futbol menajerlik oyunu yapıyorum.
+Yazılım geliştiriciyim; Windows araçları yapıyorum; bir de futbol menajerlik oyunu yaptım.
 
 [burakkayadev.com](https://burakkayadev.com)&emsp;[İletişim](https://burakkayadev.com/#contact)&emsp;[X&nbsp;@burakkayadev](https://x.com/burakkayadev)&emsp;[Instagram](https://www.instagram.com/burakkayadev/)&emsp;[Buy&nbsp;Me&nbsp;a&nbsp;Coffee](https://buymeacoffee.com/burakkayadev)&emsp;[English](#english)
 
@@ -17,7 +17,7 @@ Yazılım geliştiriciyim; Windows araçları ve bir futbol menajerlik oyunu yap
 
 Hep yapmak istediğim 3D futbol menajerlik oyunu: 41 lig, 736 kulüp. Tarayıcıda oynanıyor; Windows ve Linux için indirilebiliyor. Android için yalnızca 3D maç demosu var. Ticari bir amacı yok, isteyen oynayabilir.
 
-Durum: geliştiriliyor
+Durum: tamamlandı, güncellenmiyor
 
 ### TekTıkla
 
@@ -52,7 +52,7 @@ Sade, hızlı ve derli toplu şeyleri seviyorum; Windows'umu da öyle kullanıyo
 3. **Kullandıkça büyütüyorum.** TekTıkla yalnızca bir indiriciydi; özet, Reels, dublaj ve dönüştürücü kullandıkça geldi.
 4. **Bitince açıkça söylüyorum.** Bir projeyi bıraktığımda neyin çalışmaya devam edeceğini yazıyorum; kaynak kodu açık kalıyor.
 
-Python, JavaScript (Three.js, Electron), C# (.NET, WPF), HTML, CSS ve PowerShell ile çalışıyorum. Şu sıralar TOUCHLINE 27'yi büyütüyor, 3D oyun geliştirmeyi öğreniyor ve yapay zekâyla yeni ürünler deniyorum.
+Python, JavaScript (Three.js, Electron), C# (.NET, WPF), HTML, CSS ve PowerShell ile çalışıyorum. Şu sıralar 3D oyun geliştirmeyi öğreniyor ve yapay zekâyla yeni ürünler deniyorum.
 
 ## English
 
@@ -61,13 +61,13 @@ Python, JavaScript (Three.js, Electron), C# (.NET, WPF), HTML, CSS ve PowerShell
 
 <br>
 
-Hi, I'm Burak, a software developer. I make Windows tools and a football management game. What I build comes either from something I needed myself or from an idea I always wanted to make; I write the code together with AI.
+Hi, I'm Burak, a software developer. I make Windows tools, and I made a football management game. What I build comes either from something I needed myself or from an idea I always wanted to make; I write the code together with AI.
 
 I like things simple, fast and tidy, and I use Windows the same way. I first write and use the tool that makes my own work easier; if it holds up, I open it to everyone. TekTıkla and KolayKur started that way. TOUCHLINE 27 came from enthusiasm rather than need: I love football and management games, and I always wanted to make my own.
 
 **Projects**
 
-- **[TOUCHLINE 27](https://touchline27.com):** the 3D football management game I always wanted to make, with 41 leagues and 736 clubs. It plays in the browser and can be downloaded for Windows and Linux. On Android there is only a 3D match demo. Non-commercial; anyone can play. Status: in development.
+- **[TOUCHLINE 27](https://touchline27.com):** the 3D football management game I always wanted to make, with 41 leagues and 736 clubs. It plays in the browser and can be downloaded for Windows and Linux. On Android there is only a 3D match demo. Non-commercial; anyone can play. Status: completed, no longer updated.
 - **[TekTıkla](https://github.com/burakkayadev/TekTikla):** paste a link, pick a quality, download. AI video summaries, Reels clips, dubbing and file conversion are built in. For Windows 10 and 11, also usable from a phone on the same Wi-Fi, with an interface in 13 languages. Status: usable, no longer updated (last release v3.0.0).
 - **[KolayKur](https://github.com/burakkayadev/KolayKur):** search, install, update and remove Windows apps without opening a terminal. Works with winget and the Microsoft Store; a single exe that needs no installation. Status: usable, archived (last release v1.0.0).
 
@@ -80,7 +80,7 @@ The screenshots come from the apps themselves. You can try clickable demos of al
 3. **I grow it by using it.** TekTıkla was only a downloader; summaries, Reels, dubbing and a converter came as I used it.
 4. **I say so plainly when it's done.** When I stop working on a project, I write down what will keep working. The source code stays open.
 
-I work with Python, JavaScript (Three.js, Electron), C# (.NET, WPF), HTML, CSS and PowerShell. Right now I'm growing TOUCHLINE 27, learning 3D game development and trying out new products with AI.
+I work with Python, JavaScript (Three.js, Electron), C# (.NET, WPF), HTML, CSS and PowerShell. Right now I'm learning 3D game development and trying out new products with AI.
 
 Contact: [burakkayadev.com](https://burakkayadev.com/?lang=en#contact)
 
