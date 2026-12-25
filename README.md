@@ -5,7 +5,7 @@
 </picture>
 </h1>
 
-Yazılım geliştiriciyim; Windows araçları yapıyorum; bir de futbol menajerlik oyunu yaptım.
+Windows araçları yapıyorum; bir de futbol menajerlik oyunu yaptım.
 
 [burakkayadev.com](https://burakkayadev.com)&emsp;[İletişim](https://burakkayadev.com/#contact)&emsp;[X&nbsp;@burakkayadev](https://x.com/burakkayadev)&emsp;[Instagram](https://www.instagram.com/burakkayadev/)&emsp;[Buy&nbsp;Me&nbsp;a&nbsp;Coffee](https://buymeacoffee.com/burakkayadev)&emsp;[English](#english)
 
@@ -41,7 +41,7 @@ Durum: kullanılabilir, arşivlendi (son sürüm v1.0.0)
 
 ## Hakkımda
 
-Merhaba, ben Burak. Yazılım geliştiriyorum. Yaptıklarım ya kendi ihtiyacımdan ya da hep yapmak istediğim bir fikirden çıkıyor; kodu yapay zekâyla birlikte yazıyorum.
+Merhaba, ben Burak. Yaptıklarım ya kendi ihtiyacımdan ya da hep yapmak istediğim bir fikirden çıkıyor; kodu yapay zekâyla birlikte yazıyorum.
 
 Sade, hızlı ve derli toplu şeyleri seviyorum; Windows'umu da öyle kullanıyorum. Önce kendi işimi kolaylaştıran aracı yazıp kullanıyorum, işe yarıyorsa herkese açıyorum. TekTıkla ve KolayKur böyle doğdu. TOUCHLINE 27 ise ihtiyaçtan değil hevesten doğdu: futbolu ve menajerlik oyunlarını çok seviyorum, hep kendi oyunumu yapmak istiyordum.
 
@@ -61,7 +61,7 @@ Python, JavaScript (Three.js, Electron), C# (.NET, WPF), HTML, CSS ve PowerShell
 
 <br>
 
-Hi, I'm Burak, a software developer. I make Windows tools, and I made a football management game. What I build comes either from something I needed myself or from an idea I always wanted to make; I write the code together with AI.
+Hi, I'm Burak. I make Windows tools, and I made a football management game. What I build comes either from something I needed myself or from an idea I always wanted to make; I write the code together with AI.
 
 I like things simple, fast and tidy, and I use Windows the same way. I first write and use the tool that makes my own work easier; if it holds up, I open it to everyone. TekTıkla and KolayKur started that way. TOUCHLINE 27 came from enthusiasm rather than need: I love football and management games, and I always wanted to make my own.
 
